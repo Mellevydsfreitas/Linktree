@@ -1,0 +1,93 @@
+body {
+  background-color: black;
+  color: white;
+  font-family: "Montserrat", sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+.container {
+  padding: 40px 20px;
+}
+
+img {
+  border-radius: 10%;
+  width: 150px;
+  margin-top: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+img:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+}
+
+h1 {
+  margin-top: 10px;
+  font-size: 2.5em;
+  letter-spacing: 1px;
+}
+
+h2 {
+  font-size: 24px;
+  color: #f0f0f0;
+  margin-top: -10px;
+}
+
+p {
+  font-size: 18px;
+}
+
+.buttons {
+  margin-top: 30px;
+}
+
+.btn {
+  font-size: 18px;
+  border-radius: 10px;
+  padding: 12px 25px;
+  margin: 10px;
+  text-decoration: none;
+  color: black;
+  background-color: yellow;
+  transition: transform 0.3s, background-color 0.3s, color 0.3s;
+  display: inline-block;
+}
+
+.btn:hover {
+  transform: scale(1.1);
+  background-color: #f0f0f0;
+}
+
+.linkedin:hover {
+  background-color: #0077b5;
+  color: white;
+}
+
+.github:hover {
+  background-color: #333;
+  color: white;
+}
+
+.portfolio:hover {
+  background-color: #ffb703;
+  color: white;
+}
+
+button {
+  background-color: yellow;
+  color: black;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 18px;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background-color: #ddd;
+  transform: scale(1.05);
+}
